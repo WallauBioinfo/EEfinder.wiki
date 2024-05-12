@@ -17,3 +17,8 @@ You can choose the lenght of flanking regions going to be extracted with the arg
 #### Modify merge lenght:
 
 There are the possibility to change the lenght for merging elements in EEfinder: `-lm --limit`
+
+#### Name your prefix:
+
+You can name the prefix that EEfinder is going to use to create your output files with: `-pr --prefix`
+We suggest to use the name of the genome with the name of the assembly like: **Ae_aeg_Aag2 for Aedes _aegypti_/Aag2**
