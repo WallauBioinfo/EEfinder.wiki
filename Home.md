@@ -145,7 +145,7 @@ We suggest to use the name of the genome with the name of the assembly like: **A
 For getting the **protein database** you can go on [ncbi virus](https://www.ncbi.nlm.nih.gov/labs/virus/vssi/#/) and follow this steps:
 
 Scroll down and select RefSeq
-![Select RefSeq](images/protein_dataset/refseq.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/f740d26f-28f8-4901-8bbd-06c4de55db1f)
 Click on download button
 ![Click Download button](images/protein_dataset/download_button.png)
 Select protein
