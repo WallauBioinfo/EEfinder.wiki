@@ -147,22 +147,22 @@ For getting the **protein database** you can go on [ncbi virus](https://www.ncbi
 Scroll down and select RefSeq
 ![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/f740d26f-28f8-4901-8bbd-06c4de55db1f)
 Click on download button
-![Click Download button](images/protein_dataset/download_button.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/f96cfef5-6739-4c28-9e3a-4fef71a46f23)
 Select protein
-![Select Protein](images/protein_dataset/select_protein.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/907e8f9a-2d40-46d1-9605-eca781d88103)
 Select Download all records
-![Select Download all records](images/protein_dataset/download_all.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/acf7ee47-89d9-4679-836a-117f27a1a765)
 Select default
-![Select default](images/protein_dataset/fasta_line.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/fbc8010b-4414-463d-a82f-5abb2fad32be)
 
 #### Protein table
 
 For getting the protein csv file continue on the RefSeq page and also click on the download button and follow this steps:
-![Select csv](images/protein_table/csv.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/43d2f250-b572-4d13-9f79-d422c60db909)
 Select csv
-![Select Download all records](images/protein_table/download_all.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/a7464fd6-95d6-45e4-8811-ec66aac1d627)
 Select Download all records
-![Follow the template](images/protein_table/template.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/3d578267-db3c-4081-bf64-65bab4956184)
 
 #### For bacterias
 
@@ -182,7 +182,8 @@ Your bacterial protein fasta file **should** have sequences recovered from NCBI 
 
 You have to register on NCBI and create an APIkey, for the APIkey go on **Account Settings** and find **API Key Management** to create your APIkey
 
-![account_settings](images/apikey/account_settings.png)
+![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/cc40c687-c793-4001-baec-2ac80d01e8e4)
+
 
 ## Filter Datasets
 
