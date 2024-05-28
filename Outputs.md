@@ -1,6 +1,6 @@
 
 
-Name|Meaning
+Name|Information
 | --- | --- |
 prefix.EEs.fa|Fasta file with Endogenous Elements nucleotide sequences
 prefix.EEs.tax.tsv|TSV file with Endogenous Elements taxonomy
