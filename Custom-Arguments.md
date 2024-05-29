@@ -12,6 +12,8 @@ For decide which philogetic level is going to be use, between family or genus, u
 
 You can choose the range for cleaning redundant hits on the similarity analysis with the argument: `-rj --range_junction`
 
+![range_junction](https://github.com/WallauBioinfo/EEfinder/assets/76237031/a0e3b818-9eb2-4ef3-8401-231c25e0c2c0)
+
 #### Modify min lenght of contigs:
 
 In EEfinder, you can choose the minimum lenght of contigs that BLAST/DIAMOND is going to use with the argument: `-ln --lenght`
