@@ -6,11 +6,15 @@ For not deleting temporaries after conclusion use the argument: `-rm`
 
 For decide which philogetic level is going to be use, between family or genus, use the argument: `-ml --merge_level`
 
-![](https://github.com/WallauBioinfo/EEfinder/blob/master/images/limite_merge_figura.png)
+![limite_merge_figura](https://github.com/WallauBioinfo/EEfinder/assets/76237031/08c9cf46-88f7-46c0-b86f-b3394879ce7b)
+
+#### Range junction:
+
+You can choose the range for cleaning redundant hits on the similarity analysis with the argument: `-rj --range_junction`
 
 #### Modify min lenght of contigs:
 
-In EEfinder you can choose the minimum lenght of contigs that BLAST/DIAMOND is going to use with the argument: `-ln --lenght`
+In EEfinder, you can choose the minimum lenght of contigs that BLAST/DIAMOND is going to use with the argument: `-ln --lenght`
 
 #### Modify flank lenght:
 
