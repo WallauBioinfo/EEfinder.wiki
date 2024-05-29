@@ -6,6 +6,8 @@ For not deleting temporaries after conclusion use the argument: `-rm`
 
 For decide which philogetic level is going to be use, between family or genus, use the argument: `-ml --merge_level`
 
+![](https://github.com/WallauBioinfo/EEfinder/blob/master/images/limite_merge_figura.png)
+
 #### Modify min lenght of contigs:
 
 In EEfinder you can choose the minimum lenght of contigs that BLAST/DIAMOND is going to use with the argument: `-ln --lenght`
