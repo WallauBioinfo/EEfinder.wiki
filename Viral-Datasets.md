@@ -3,7 +3,7 @@
 For getting the **protein database** you can go on [ncbi virus](https://www.ncbi.nlm.nih.gov/labs/virus/vssi/#/) and follow this steps:
 
 Scroll down and select RefSeq protein
-![Screenshot_2](https://github.com/user-attachments/assets/7672c736-e93b-43a4-920d-2576b673703d)
+![image](https://github.com/user-attachments/assets/7f963aa2-7f56-46b4-acbe-a3df8cab79fd)
 Click on download button
 ![image](https://github.com/WallauBioinfo/EEfinder/assets/16391255/f96cfef5-6739-4c28-9e3a-4fef71a46f23)
 Select protein
