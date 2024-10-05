@@ -26,12 +26,15 @@ You can choose the range for cleaning redundant hits on the similarity analysis 
 The range junction is applied in the blast results. The filter is applied by query name and query start and end ranges, an example of the range junction effect:
 
 INPUT:
+
 | qseqid       | sseqid   | pident | length | mismatch | gapopen | qstart | qend   | sstart | send | evalue   | bitscore |
 | ------------ | -------- | ------ | ------ | -------- | ------- | ------ | ------ | ------ | ---- | -------- | -------- |
 | aag2_ctg_162 | AAC97621 | 30.636 | 173    | 108      | 3       | 130612 | 130100 | 132    | 294  | 2.43e-08 | 69.7     |
 | aag2_ctg_162 | AAU10897 | 23.611 | 216    | 163      | 2       | 130717 | 130073 | 134    | 348  | 2.52e-10 | 75.3     |
 | aag2_ctg_162 | AOC55195 | 24.535 | 269    | 197      | 4       | 130864 | 130073 | 84     | 351  | 4.49e-11 | 77.8     |
+
 OUTPUT:
+
 | qseqid       | sseqid   | pident | length | mismatch | gapopen | qstart | qend   | sstart | send | evalue   | bitscore | sense |
 | ------------ | -------- | ------ | ------ | -------- | ------- | ------ | ------ | ------ | ---- | -------- | -------- | ----- |
 | aag2_ctg_162 | AOC55195 | 24.535 | 269    | 197      | 4       | 130073 | 130864 | 84     | 351  | 4.49e-11 | 77.8     | -     |
