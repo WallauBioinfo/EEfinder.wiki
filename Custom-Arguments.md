@@ -1,29 +1,29 @@
-#### Keeping temporay files:
+#### Keeping temporary files:
 
 For not deleting temporary files after conclusion use the argument flag `-rm`.
 
 ### Merge elements
 
-Considering that endogenous viruses represents ancestral integrations, and that the region of endogenous element may undergo different modifications such as deletions or insertions, and that the current taxonomic levels could not represent the original taxonomic level of the ancestral virus, we implemented two arguments that the user can set do merge fragmented elements.
+Since endogenous viruses represent ancestral integrations, and the regions of endogenous elements may undergo various modifications such as deletions or insertions, the current taxonomic levels might not accurately reflect the original classification of the ancestral virus. To address this, we implemented two arguments that allow the user to merge fragmented elements.
 
-#### Modify merge lenght:
+#### Modify merge length:
 
-There are the possibility to change the lenght for merging elements in EEfinder: `-lm --limit`. This value will be applied to merge two or more endogenus element of the same taxon (defined in `--merge_level` argument) in a specific range.
+It is possible to adjust the length for merging elements in EEfinder using the `-lm` or `--limit argument`. This value will be applied to merge two or more endogenous elements of the same taxon (as defined by the --merge_level argument) within a specific range.
 
 #### Merge level:
 
-For decide which taxonomy level is going to be use, between family or genus, use the argument: `-ml --merge_level`. See the example bellow.
+To select which taxonomic level (family or genus) to use for merging, use the argument `-ml` or `--merge_level`. See the example below.
 
-![limite_merge_figura](https://github.com/WallauBioinfo/EEfinder/assets/76237031/08c9cf46-88f7-46c0-b86f-b3394879ce7b)
+![SupFig1](https://github.com/user-attachments/assets/db3c97de-af45-49e3-a8b5-09cf247a0977)
 
 
 #### Range junction:
 
-You can choose the range for cleaning redundant hits on the similarity analysis with the argument: `-rj --range_junction`. 
+You can specify the range for cleaning redundant hits during the similarity analysis using the argument `-rj` or `--range_junction`.
 
 ![range_junction](https://github.com/WallauBioinfo/EEfinder/assets/76237031/a0e3b818-9eb2-4ef3-8401-231c25e0c2c0).
 
-The range junction is applied in the blast results. The filter is applied by query name and query start and end ranges, an example of the range junction effect:
+The range junction is applied to the BLAST results. The filter is based on the query name and the start and end ranges of the query. Below is an example of the range junction effect:
 
 INPUT:
 
@@ -39,17 +39,17 @@ OUTPUT:
 | ------------ | -------- | ------ | ------ | -------- | ------- | ------ | ------ | ------ | ---- | -------- | -------- | ----- |
 | aag2_ctg_162 | AOC55195 | 24.535 | 269    | 197      | 4       | 130073 | 130864 | 84     | 351  | 4.49e-11 | 77.8     | -     |
 
-As in the example, both matches (sseqids AAC97621 and AAU10897) represents the same region that the AOC55195, so the EEfinder removes the first two ones owing the redundance.
+As shown in the example, both matches (sseqids AAC97621 and AAU10897) represent the same region as AOC55195. Therefore, EEfinder removes the first two due to redundancy.
 
 #### Modify min lenght of contigs:
 
-In EEfinder, you can choose the minimum lenght of contigs that BLAST/DIAMOND is going to use with the argument: `-ln --lenght`
+In EEfinder, you can specify the minimum length of contigs that BLAST/DIAMOND will use with the argument `-ln` or `--length`.
 
 #### Modify flank lenght:
 
-You can choose the lenght of flanking regions going to be extracted with the argument: `-fl --flank`
+You can specify the length of the flanking regions to be extracted using the argument `-fl` or `--flank`.
 
 #### Name your prefix:
 
-You can name the prefix that EEfinder is going to use to create your output files with: `-pr --prefix`
-We suggest to use the name of the genome with the name of the assembly like: **Ae_aeg_Aag2 for Aedes _aegypti_/Aag2**
+You can name the prefix that EEfinder will use to create your output files with: `-pr --prefix`
+We suggest using the name of the genome with the name of the assembly like: **Ae_aeg_Aag2 for Aedes _aegypti_/Aag2**
