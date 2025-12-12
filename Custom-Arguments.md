@@ -22,7 +22,7 @@ To select which taxonomic level (family or genus) to use for merging, use the ar
 You can specify the range for cleaning redundant hits during the similarity analysis using the argument `-rj` or `--range_junction`.
 
 
-<img width="3507" height="2170" alt="text30-4-9" src="https://github.com/user-attachments/assets/7920bbdc-9923-4a91-a1d1-a01dc5f91682" />
+<img width="1100" height="600" alt="text30-4-9" src="https://github.com/user-attachments/assets/7920bbdc-9923-4a91-a1d1-a01dc5f91682" />
 
 The range junction is applied to the BLAST results. The filter is based on the query name and the start and end ranges of the query. Below is an example of the range junction effect:
 
